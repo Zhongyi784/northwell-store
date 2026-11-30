@@ -1,6 +1,6 @@
 backend:
-  name: git-gateway
-  branch: main
+  name: turbo-github
+  turbo_site_id: f151a036-b177-4498-9cd7-25d68e76b223
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
