@@ -1,0 +1,105 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: simple
+locale: en
+
+collections:
+  - name: "site_settings"
+    label: "Website & Homepage"
+    files:
+      - name: "site"
+        label: "Website settings"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - { label: "Announcement bar", name: "announcement", widget: "string" }
+          - { label: "Brand name", name: "brand_name", widget: "string" }
+          - { label: "Brand tagline", name: "brand_tagline", widget: "string" }
+          - { label: "Hero eyebrow", name: "hero_eyebrow", widget: "string" }
+          - { label: "Hero title - first line", name: "hero_title_first", widget: "string" }
+          - { label: "Hero title - second line", name: "hero_title_second", widget: "string" }
+          - { label: "Hero description", name: "hero_description", widget: "text" }
+          - { label: "Hero button", name: "hero_button", widget: "string" }
+          - { label: "Hero caption", name: "hero_caption", widget: "string" }
+          - { label: "Hero background image", name: "hero_image", widget: "image", required: false }
+          - label: "Homepage benefit points"
+            name: "benefits"
+            widget: "list"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "string" }
+          - { label: "Story eyebrow", name: "story_eyebrow", widget: "string" }
+          - { label: "Story title - first line", name: "story_title_first", widget: "string" }
+          - { label: "Story title - second line", name: "story_title_second", widget: "string" }
+          - { label: "Story description", name: "story_description", widget: "text" }
+          - { label: "Story image", name: "story_image", widget: "image", required: false }
+          - { label: "Story link text", name: "story_link", widget: "string" }
+          - { label: "Newsletter eyebrow", name: "newsletter_eyebrow", widget: "string" }
+          - { label: "Newsletter title - first line", name: "newsletter_title_first", widget: "string" }
+          - { label: "Newsletter title - second line", name: "newsletter_title_second", widget: "string" }
+          - { label: "Footer copyright", name: "footer_copyright", widget: "string" }
+          - { label: "Home navigation label", name: "nav_home", widget: "string" }
+          - { label: "Shop navigation label", name: "nav_shop", widget: "string" }
+          - { label: "Women's navigation label", name: "nav_women", widget: "string" }
+          - { label: "Footer Explore heading", name: "footer_explore", widget: "string" }
+          - { label: "Footer Help heading", name: "footer_help", widget: "string" }
+          - { label: "Footer Shop link", name: "footer_shop", widget: "string" }
+          - { label: "Footer About link", name: "footer_approach", widget: "string" }
+          - { label: "Footer Contact link", name: "footer_contact", widget: "string" }
+          - { label: "Footer Shipping link", name: "footer_shipping", widget: "string" }
+          - { label: "Footer Privacy link", name: "footer_privacy", widget: "string" }
+          - { label: "Newsletter button", name: "newsletter_button", widget: "string" }
+          - { label: "Newsletter email placeholder", name: "newsletter_placeholder", widget: "string" }
+          - { label: "Newsletter disclaimer", name: "newsletter_disclaimer", widget: "text" }
+          - { label: "Product detail disclaimer", name: "product_disclaimer", widget: "text" }
+          - label: "Customer service contacts (plain text only)"
+            name: "support_contacts"
+            widget: "list"
+            fields:
+              - { label: "Channel", name: "label", widget: "string" }
+              - { label: "Contact details", name: "value", widget: "string", required: false }
+  - name: "catalog"
+    label: "Products"
+    files:
+      - name: "products"
+        label: "Product catalogue"
+        file: "content/products.json"
+        format: "json"
+        fields:
+          - label: "Products"
+            name: "products"
+            widget: "list"
+            summary: "{{name}} — ${{price}}"
+            fields:
+              - { label: "Product ID (keep unique; do not change after publishing)", name: "id", widget: "string" }
+              - { label: "Product name", name: "name", widget: "string" }
+              - { label: "Short description", name: "desc", widget: "text" }
+              - { label: "Price (USD)", name: "price", widget: "number", value_type: "float", min: 0 }
+              - { label: "Category tag", name: "tag", widget: "string" }
+              - { label: "Display style", name: "tone", widget: "select", options: ["", "sand", "dark"] }
+              - { label: "Product image", name: "image", widget: "image", required: false }
+  - name: "page_content"
+    label: "Other Pages"
+    files:
+      - name: "pages"
+        label: "Page text"
+        file: "content/pages.json"
+        format: "json"
+        fields:
+          - { label: "Shop page title", name: "shop_title", widget: "string" }
+          - { label: "Shop page introduction", name: "shop_intro", widget: "text" }
+          - { label: "About eyebrow", name: "about_eyebrow", widget: "string" }
+          - { label: "About title", name: "about_title", widget: "string" }
+          - { label: "About text", name: "about_body", widget: "text" }
+          - { label: "Contact eyebrow", name: "contact_eyebrow", widget: "string" }
+          - { label: "Contact title", name: "contact_title", widget: "string" }
+          - { label: "Contact introduction", name: "contact_intro", widget: "text" }
+          - { label: "Shipping page title", name: "shipping_title", widget: "string" }
+          - { label: "Shipping & returns text", name: "shipping_body", widget: "text" }
+          - { label: "Privacy page title", name: "privacy_title", widget: "string" }
+          - { label: "Privacy policy text", name: "privacy_body", widget: "text" }
