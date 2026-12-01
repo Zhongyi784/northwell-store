@@ -1,13 +1,14 @@
 {
   "announcement": "Complimentary worldwide shipping on eligible orders",
-  "brand_name": "NORTHWELL",
-  "brand_tagline": "MEN'S WELLNESS",
+  "brand_name": "PureVigor Studio",
+  "brand_tagline": "Nature's Essence, Your Vitality",
   "hero_eyebrow": "A MORE CONSIDERED ROUTINE",
   "hero_title_first": "Wellness that",
   "hero_title_second": "moves with you.",
   "hero_description": "Thoughtfully presented products for everyday wellbeing, confidence and a balanced lifestyle.",
   "hero_button": "Explore the collection",
   "hero_caption": "A daily ritual, made simple.",
+  "hero_image": "",
   "benefits": [
     {
       "heading": "01 / DAILY ROUTINE",
@@ -26,11 +27,26 @@
   "story_title_first": "Make room for",
   "story_title_second": "feeling your best.",
   "story_description": "Good routines start with good information. Explore product details, ingredient lists and practical guidance before choosing what fits your lifestyle.",
+  "story_image": "",
   "story_link": "Our approach",
   "newsletter_eyebrow": "NOTES FROM NORTHWELL",
   "newsletter_title_first": "A little more wellbeing",
   "newsletter_title_second": "in your inbox.",
   "footer_copyright": "© 2026 Northwell. Demo storefront.",
+  "nav_home": "Home",
+  "nav_shop": "Men's Wellness",
+  "nav_women": "Women's Wellness",
+  "footer_explore": "Explore",
+  "footer_help": "Help",
+  "footer_shop": "Shop",
+  "footer_approach": "Our approach",
+  "footer_contact": "Contact",
+  "footer_shipping": "Shipping & returns",
+  "footer_privacy": "Privacy",
+  "newsletter_button": "Sign up",
+  "newsletter_placeholder": "Your email address",
+  "newsletter_disclaimer": "By subscribing, you agree to receive occasional updates. You can unsubscribe anytime.",
+  "product_disclaimer": "For product questions or purchase enquiries, please contact our customer service team using the contact details displayed on this website. Product details and claims must be verified before publication.",
   "support_contacts": [
     {
       "label": "WhatsApp",
@@ -52,21 +68,5 @@
       "label": "Other channel",
       "value": "Add another contact method"
     }
-  ],
-  "hero_image": "",
-  "story_image": "",
-  "nav_home": "Home",
-  "nav_shop": "Men's Wellness",
-  "nav_women": "Women's Wellness",
-  "footer_explore": "Explore",
-  "footer_help": "Help",
-  "footer_shop": "Shop",
-  "footer_approach": "Our approach",
-  "footer_contact": "Contact",
-  "footer_shipping": "Shipping & returns",
-  "footer_privacy": "Privacy",
-  "newsletter_disclaimer": "By subscribing, you agree to receive occasional updates. You can unsubscribe anytime.",
-  "newsletter_button": "Sign up",
-  "newsletter_placeholder": "Your email address",
-  "product_disclaimer": "For product questions or purchase enquiries, please contact our customer service team using the contact details displayed on this website. Product details and claims must be verified before publication."
+  ]
 }
