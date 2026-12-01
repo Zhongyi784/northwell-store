@@ -1,7 +1,31 @@
 {
   "products": [
-    {"id":"daily", "name":"Daily Wellness Formula", "desc":"A sample botanical blend for a considered daily routine.", "price":29, "tag":"DAILY ROUTINE", "tone":"", "image":""},
-    {"id":"herbal", "name":"Herbal Balance Complex", "desc":"A sample formula concept with clearly presented ingredients.", "price":35, "tag":"BOTANICAL BLEND", "tone":"sand", "image":""},
-    {"id":"care", "name":"Everyday Care Spray", "desc":"A sample personal-care product page for storefront testing.", "price":22, "tag":"PERSONAL CARE", "tone":"dark", "image":""}
+    {
+      "id": "daily",
+      "name": "Daily Wellness Formula",
+      "desc": "A sample botanical blend for a considered daily routine.",
+      "price": 29,
+      "tag": "DAILY ROUTINE",
+      "tone": "sand",
+      "image": "/images/uploads/dagao.JPG"
+    },
+    {
+      "id": "herbal",
+      "name": "Herbal Balance Complex",
+      "desc": "A sample formula concept with clearly presented ingredients.",
+      "price": 35,
+      "tag": "BOTANICAL BLEND",
+      "tone": "sand",
+      "image": "/images/uploads/dadagao.JPG"
+    },
+    {
+      "id": "care",
+      "name": "Everyday Care Spray",
+      "desc": "A sample personal-care product page for storefront testing.",
+      "price": 15,
+      "tag": "PERSONAL CARE",
+      "tone": "dark",
+      "image": "/images/uploads/9liyaowan.JPG"
+    }
   ]
 }
