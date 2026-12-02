@@ -82,12 +82,12 @@ collections:
               - { label: "Price (USD)", name: "price", widget: "number", value_type: "float", min: 0 }
               - { label: "Category tag", name: "tag", widget: "string" }
               - label: "Product audience"
-  name: "audience"
-  widget: "select"
-  options:
-    - { label: "Men's Wellness", value: "men" }
-    - { label: "Women's Wellness", value: "women" }
-  default: "men"
+                name: "audience"
+                widget: "select"
+                options:
+              - { label: "Men's Wellness", value: "men" }
+              - { label: "Women's Wellness", value: "women" }
+                default: "men"
               - { label: "Display style", name: "tone", widget: "select", options: ["", "sand", "dark"] }
               - { label: "Product image", name: "image", widget: "image", required: false }
   - name: "page_content"
