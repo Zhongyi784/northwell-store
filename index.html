@@ -26,7 +26,65 @@
       <div class="product-grid" id="featured-products"></div>
     </section>
     <section class="story-band"><div class="story-image"><div class="abstract-leaf"></div></div><div class="story-copy"><p class="eyebrow">THE NORTHWELL APPROACH</p><h2>Make room for<br><em>feeling your best.</em></h2><p>Good routines start with good information. Explore product details, ingredient lists and practical guidance before choosing what fits your lifestyle.</p><a href="about.html" class="text-link">Our approach ↗</a></div></section>
-    <section class="newsletter wrap"><p class="eyebrow">NOTES FROM NORTHWELL</p><h2>A little more wellbeing<br>in your inbox.</h2><form id="newsletter-form"><input id="newsletter-placeholder" type="email" required placeholder="Your email address"><button class="btn" id="newsletter-button" type="submit">Sign up</button></form><small id="newsletter-disclaimer">By subscribing, you agree to receive occasional updates. You can unsubscribe anytime.</small></section>
+    <section class="newsletter wrap">
+  <p class="eyebrow">NOTES FROM NORTHWELL</p>
+
+  <h2>A little more wellbeing<br>in your inbox.</h2>
+
+  <form
+    id="newsletter-form"
+    name="newsletter"
+    method="POST"
+    data-netlify="true"
+    data-netlify-honeypot="bot-field"
+    action="/?newsletter=success"
+  >
+
+    <input type="hidden" name="form-name" value="newsletter">
+
+    <div hidden>
+      <label>
+        Do not fill this out:
+        <input name="bot-field">
+      </label>
+    </div>
+
+    <input
+      id="newsletter-placeholder"
+      type="email"
+      name="email"
+      autocomplete="email"
+      required
+      placeholder="Enter your email address"
+    >
+
+    <label class="newsletter-consent">
+      <input
+        type="checkbox"
+        name="marketing_consent"
+        value="yes"
+        required
+      >
+      I agree to receive occasional news and product updates
+      from NORTHWELL by email.
+    </label>
+
+    <button
+      class="btn"
+      id="newsletter-button"
+      type="submit"
+    >
+      Sign up
+    </button>
+
+  </form>
+
+  <small id="newsletter-disclaimer">
+    You can withdraw your consent at any time.
+    Please read our
+    <a href="privacy.html">Privacy Policy</a>.
+  </small>
+</section>
   </main>
   <footer class="footer"><div class="brand"><span class="brand-mark">N</span><span>NORTHWELL<small>MEN'S WELLNESS</small></span></div><div><b id="footer-explore">Explore</b><a href="category.html" id="footer-shop">Shop</a><a href="about.html" id="footer-approach">Our approach</a></div><div><b id="footer-help">Help</b><a href="contact.html" id="footer-contact">Contact</a><a href="shipping.html" id="footer-shipping">Shipping & returns</a><a href="privacy.html" id="footer-privacy">Privacy</a></div><div class="copyright">© 2026 Northwell. Demo storefront.</div></footer>
   <div class="search-panel" id="search-panel"><button id="search-close" aria-label="Close">×</button><input id="search-input" placeholder="Search products…"><div id="search-results"></div></div>
