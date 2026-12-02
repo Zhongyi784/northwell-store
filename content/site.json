@@ -27,7 +27,7 @@
   "story_title_first": "Make room for",
   "story_title_second": "feeling your best.",
   "story_description": "Good routines start with good information. Explore product details, ingredient lists and practical guidance before choosing what fits your lifestyle.",
-  "story_image": "/images/uploads/纯粹活力绿色工作室徽标.png",
+  "story_image": "",
   "story_link": "Our approach",
   "newsletter_eyebrow": "NOTES FROM NORTHWELL",
   "newsletter_title_first": "A little more wellbeing",
@@ -50,22 +50,22 @@
   "support_contacts": [
     {
       "label": "WhatsApp",
-      "value": "Add WhatsApp number"
+      "value": "+852 7040 4654"
     },
     {
-      "label": "Telegram",
-      "value": "Add Telegram number / username"
+      "label": "WhatsApp",
+      "value": "+852 6425 7964"
     },
     {
-      "label": "Phone",
-      "value": "Add customer-service phone number"
+      "label": "WhatsApp",
+      "value": "+852 5902 3891"
     },
     {
       "label": "Email",
-      "value": "Add customer-service email"
+      "value": "purevigorstudio@outlook.com"
     },
     {
-      "label": "Other channel",
+      "label": "Telegram",
       "value": "Add another contact method"
     }
   ]
