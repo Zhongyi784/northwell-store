@@ -85,8 +85,8 @@ collections:
                 name: "audience"
                 widget: "select"
                 options:
-              - { label: "Men's Wellness", value: "men" }
-              - { label: "Women's Wellness", value: "women" }
+                  - { label: "Men's Wellness", value: "men" }
+                  - { label: "Women's Wellness", value: "women" }
                 default: "men"
               - { label: "Display style", name: "tone", widget: "select", options: ["", "sand", "dark"] }
               - { label: "Product image", name: "image", widget: "image", required: false }
