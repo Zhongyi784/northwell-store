@@ -93,4 +93,8 @@
     grid-row: 2;
   }
 }
-
+/* Hide homepage product package and translucent circle */
+.hero-art .sun,
+.hero-art .hero-bottle {
+  display: none !important;
+}
